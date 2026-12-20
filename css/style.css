@@ -1,0 +1,255 @@
+
+/*style de la page CV*/
+section {
+  background-color: #FFF9FC;
+  padding : 20px;
+  margin : 15px;
+  border-radius : 5px;
+}
+section h2 {
+  color: #A66C8C;
+  border-bottom : 2px solid #E8C4D8;
+  padding-bottom : 10px;
+}
+section p {
+  color : black;
+}
+section h3 {
+  color : rgb(51, 51, 51);
+  font-size: medium;
+  font-weight: bold;
+}
+
+
+/*style de la page book films*/
+.images {
+  display : flex;
+  justify-content: center;
+  gap : 30px;
+
+}
+.image {
+  text-align: center;
+}
+.image img {
+  width: 180px;
+  height: 270px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/*style de le page interest*/
+
+.video-interest {
+  display: block;
+  margin: 30px auto;
+  width : 80%;
+  max-width: 1000px;
+  height: auto;
+  border-radius: 15px;
+}
+
+/*La carte interactive*/
+#town-map {
+  display: block;
+  margin: 20px auto;
+  border-radius: 15px;
+}
+.back-map {
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background-color: #E8C4D8;
+  color: #594650;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.back-map:hover {
+  background-color: #A66C8C;
+  color: white;
+}
+.place {
+  display: block;
+  margin: 30px auto;
+  width: 70%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 15px;
+
+}
+.town-audio {
+    display: block;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 500px;
+}
+
+/*video de IUT*/
+.videoiut {
+    display: block;
+    margin: 30px auto;
+    width: 80%;
+    max-width: 1000px;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 15px;
+}
+
+/*mini menu dans CV*/
+
+ul {
+  margin: 10px auto 0; 
+  padding: 0; 
+  list-style: none; 
+  display: table;
+  width: 100px;
+  text-align: center;
+
+}
+li { 
+  display: table-cell; 
+  position: relative; 
+  padding: 5px 0;
+}
+a {
+  color: #372626;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  
+  display: inline-block;
+  padding: 5px 10px;
+  position: relative;
+}
+
+/*style general*/
+p {
+	font-family: verdana;
+  font-size: large;
+}
+
+body {
+  background-color : transparent;
+  font-family: Arial, sans-serif;
+  color: #594650;
+  margin: 0;
+}
+
+header {
+  background-color: transparent;
+  color: #A66C8C;
+  text-align: center;
+  padding : 30px;
+  font-family: Georgia, sans-serif;
+}
+
+main {
+  font-size: large;
+  font-family: Arial, sans-serif;
+  color: black;
+}
+
+h2 {
+  color: black;
+}
+
+table, th, td {
+	border: 1px solid black;
+}
+
+/*en bas de la page*/
+footer {
+  background-color: transparent;
+  color: #A66C8C;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+
+}
+footer p {
+  font-size: 14px;
+  margin: 8px;
+  font-family: cursive;
+}
+
+footer a {
+  color: white;
+  background-color: #594650;
+  border-radius: 10px;
+  padding: 5px 10px;
+  text-decoration: none;
+}
+
+footer a:hover {
+  background-color: #DDB0C8;
+}
+
+
+
+
+/*style menu principale*/
+.menu ul { 
+  margin: 20px auto 0; 
+  padding: 0; 
+  list-style: none; 
+  display: table;
+  width: 600px;
+  text-align: center;
+}
+
+.menu li { 
+  display: table-cell; 
+  position: relative; 
+  padding: 15px 0;
+}
+.menu a {
+  color: #000000;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 0.15em;
+  
+  display: inline-block;
+  padding: 15px 20px;
+  position: relative;
+}
+.menu a:after {    
+  background: none repeat scroll 0 0 transparent;
+  bottom: 0;
+  content: "";
+  display: block;
+  height: 2px;
+  left: 50%;
+  position: absolute;
+  background: #000000;
+  transition: width 0.3s ease 0s, left 0.3s ease 0s;
+  width: 0;
+}
+.menu a:hover:after { 
+  width: 100%; 
+  left: 0; 
+}
+@media screen and (max-height: 300px) {
+  ul {
+    margin-top: 40px;
+  }
+}
+
+.back-to-top {
+    background-color: lightblue;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    width: 120px;
+}
+
+.back-to-top a {
+    text-decoration: none;
+    color: black;
+}
+
+.back-to-top:hover {
+    background-color: skyblue;
+}
+
